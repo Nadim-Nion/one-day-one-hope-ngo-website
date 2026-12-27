@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>One Day One Hope | Volunteer in Bangladesh</title>
+    <meta
+      name="description"
+      content="Explore volunteer work in Bangladesh, from community meals and coastal restoration to student outreach and animal care."
+    />
+    <link rel="icon" href="/logo.svg" />
+    <link
+      rel="preload"
+      href="/src/assets/hope.webp"
+      as="image"
+      fetchpriority="high"
+    />
+    <script>
+      try {
+        document.documentElement.classList.toggle(
+          "dark",
+          localStorage.theme === "dark",
+        );
+      } catch {}
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
