@@ -1,31 +1,95 @@
 @import "tailwindcss";
+
+@import "@fontsource-variable/source-serif-4";
+@import "@fontsource-variable/source-sans-3";
+
+
 :root {
-  font-family: "Plus Jakarta Sans Variable", sans-serif;
-  --bg: #fffefa;
-  --ink: #103d31;
-  --muted: #53685f;
-  --accent: #007750;
-  --soft: #f3f6ed;
-  --line: #dce5dd;
-  --gold: #ffcc46;
-  background: var(--bg);
-  color: var(--ink);
-  font-size: clamp(16px, 1.14vw, 34px);
-  scroll-behavior: smooth;
-  scroll-padding-top: 5.3rem;
+  --bg: #ffffff;
+  --ink: #202824;
+  --muted: #46524b;
+  --accent: #176247;
+  --soft: #f5f6f3;
+  --line: #e1e5e2;
+  --gold: #eab547;
+
+  --accent-hover: #104b36;
 }
+
 .dark {
-  --bg: #0c231e;
-  --soft: #122f28;
-  --ink: #faf9ee;
-  --line: #36524b;
-  --muted: #bed3cb;
-  --accent: #72dfb6;
+  --bg: #151a17;
+  --ink: #f3f5f3;
+  --muted: #b6c1ba;
+  --accent: #80c7a5;
+  --soft: #202823;
+  --line: #354139;
+  --gold: #eab547;
+
+  --accent-hover: #a3d9bd;
 }
+
+
+.shade {
+  background: linear-gradient(
+    90deg,
+    rgba(10, 18, 14, 0.78) 0%,
+    rgba(10, 18, 14, 0.55) 40%,
+    rgba(10, 18, 14, 0.12) 100%
+  );
+}
+
+h1 svg {
+  display: none;
+}
+
+h1 span {
+  color: inherit;
+}
+
+@media (max-width: 760px) {
+  .shade {
+    background: linear-gradient(
+      180deg,
+      rgba(10, 18, 14, 0.1) 10%,
+      rgba(10, 18, 14, 0.85) 85%
+    );
+  }
+}
+
 .wrap {
   width: min(88%, 78rem);
   margin: auto;
 }
+
+
+body {
+  font-family: "Source Sans 3 Variable", sans-serif;
+  font-weight: 400;
+  line-height: 1.7;
+}
+
+h1,
+h2 {
+  font-family: "Source Serif 4 Variable", serif;
+  font-weight: 700;
+  letter-spacing: -0.025em;
+}
+
+h1 {
+  font-size: clamp(3rem, 5.5vw, 5.5rem);
+  line-height: 1.08;
+}
+
+h2 {
+  font-size: clamp(2rem, 3.2vw, 3.2rem);
+  line-height: 1.2;
+}
+
+h3 {
+  font-weight: 600;
+  letter-spacing: -0.015em;
+}
+
 header {
   background: var(--bg);
   position: sticky;

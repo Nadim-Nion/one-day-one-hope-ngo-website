@@ -14,6 +14,12 @@ importers:
       '@fontsource-variable/plus-jakarta-sans':
         specifier: ^5.2.0
         version: 5.3.1
+      '@fontsource-variable/source-sans-3':
+        specifier: ^6.0.1
+        version: 6.0.1
+      '@fontsource-variable/source-serif-4':
+        specifier: ^6.0.1
+        version: 6.0.1
       framer-motion:
         specifier: ^12.23.0
         version: 12.43.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -215,6 +221,12 @@ packages:
 
   '@fontsource-variable/plus-jakarta-sans@5.3.1':
     resolution: {integrity: sha512-gAU0yNCltN+rvUKNdc5KkVfI8fli4yNd9LFvxQd+EQ7qArbV9CmcfrrDQMZvKYQat6XDqpQSOVZr0OKOJopqEg==}
+
+  '@fontsource-variable/source-sans-3@6.0.1':
+    resolution: {integrity: sha512-5bfe9YT3MvsDi9LvHMcdn3PtMjNrGPrV89g8k0+H39kuEr8n6hRVCd+LI21mY0FiVUKiSyBIOOWQolWzGbA22Q==}
+
+  '@fontsource-variable/source-serif-4@6.0.1':
+    resolution: {integrity: sha512-+LXvXcLgNWzHAucVg1A5Xf8v0Spq46JuVbHgyUxX6nisf1rdz2oFjdLKznTJWewmmV8D8qF6Hf+mAJVNA7b4eQ==}
 
   '@jridgewell/gen-mapping@0.3.13':
     resolution: {integrity: sha512-2kkt/7niJ6MgEPxF0bYdQ6etZaA+fQvDcLKckhy1yIQOzaoKjBBjSj63/aLVjYE3qhRt5dvM+uUyfCg6UKCBbA==}
@@ -805,6 +817,10 @@ snapshots:
   '@fontsource-variable/manrope@5.3.2': {}
 
   '@fontsource-variable/plus-jakarta-sans@5.3.1': {}
+
+  '@fontsource-variable/source-sans-3@6.0.1': {}
+
+  '@fontsource-variable/source-serif-4@6.0.1': {}
 
   '@jridgewell/gen-mapping@0.3.13':
     dependencies:
