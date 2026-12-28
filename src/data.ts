@@ -1,11 +1,16 @@
-import { BookOpen } from "lucide-react";
-import hero from "./assets/hope.webp";
-import meal from "./assets/meal.webp";
-import lesson from "./assets/lesson.webp";
-import dog from "./assets/dog.webp";
+import {
+  BookOpen,
+  GraduationCap,
+  HandHeart,
+  PawPrint,
+  Waves,
+} from "lucide-react";
 import beach from "./assets/beach.webp";
+import dog from "./assets/dog.webp";
+import hero from "./assets/hope.webp";
+import lesson from "./assets/lesson.webp";
+import meal from "./assets/meal.webp";
 import school from "./assets/school.webp";
-import { HandHeart, Waves, GraduationCap, PawPrint } from "lucide-react";
 export const founder =
   "https://sanjid-sabab-mahi-portfolio-f91065.netlify.app/";
 export const links = [
@@ -22,7 +27,8 @@ export const slides = [
     src: hero,
     alt: "A smiling student carrying her books",
     lines: ["One Day.", "One Hope."],
-    copy: "From street classrooms to the shores of Cox’s Bazar, we bring volunteers together to support children, families and animals.",
+    // copy: "From street classrooms to the shores of Cox’s Bazar, we bring volunteers together to support children, families and animals.",
+    copy: "We bring people together to support education, share meals, care for animals and protect the environment across Bangladesh.",
   },
   {
     src: meal,

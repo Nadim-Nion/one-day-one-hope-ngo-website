@@ -827,3 +827,74 @@ footer details {
     font-size: 0.73rem;
   }
 }
+
+
+/* Volunteer form */
+
+#Volunteer {
+  scroll-margin-top: 90px;
+}
+
+.submit-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-height: 48px;
+  cursor: pointer;
+  transition:
+    background-color 200ms ease,
+    opacity 200ms ease,
+    transform 200ms ease;
+}
+
+.submit-button:disabled {
+  opacity: 0.65;
+  cursor: wait;
+}
+
+.submit-button:active:not(:disabled) {
+  transform: scale(0.98);
+}
+
+/* Submission feedback */
+
+.form-feedback {
+  margin-top: 1rem;
+  padding: 1rem 1.25rem;
+  border: 1px solid;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+.form-feedback p {
+  margin: 0.25rem 0 0;
+  color: inherit;
+}
+
+.form-success {
+  background: #edf7f0;
+  border-color: #b8ddc5;
+  color: #176247;
+}
+
+.form-error {
+  background: #fff1f1;
+  border-color: #f5c2c2;
+  color: #a12323;
+}
+
+/* Dark mode */
+
+.dark .form-success {
+  background: #173528;
+  border-color: #315d44;
+  color: #a7e5bc;
+}
+
+.dark .form-error {
+  background: #381e20;
+  border-color: #663236;
+  color: #ffb4b4;
+}

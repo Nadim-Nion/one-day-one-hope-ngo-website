@@ -1,6 +1,6 @@
-import { useState, useRef, useEffect } from "react";
 import { motion } from "framer-motion";
-import { ArrowRight, ArrowLeft, Heart, Play } from "lucide-react";
+import { ArrowLeft, ArrowRight, Heart } from "lucide-react";
+import { useEffect, useRef, useState } from "react";
 import { slides } from "../data";
 export const Hero = ({ watch }: { watch: () => void }) => {
   const [i, set] = useState(0),
@@ -79,7 +79,7 @@ export const Hero = ({ watch }: { watch: () => void }) => {
             <p>{slide.copy}</p>
           </motion.div>
         </div>
-        <div className="flex items-center gap-6 flex-wrap">
+        {/* <div className="flex items-center gap-6 flex-wrap">
           <a href="#Programs" className="pill yellow">
             Explore programs <ArrowRight />
           </a>
@@ -89,7 +89,22 @@ export const Hero = ({ watch }: { watch: () => void }) => {
             </span>
             Watch our story
           </button>
+        </div> */}
+
+        <div className="flex flex-wrap items-center gap-5">
+          {/* Primary Button */}
+          <a href="#Volunteer" className="pill yellow">
+            Become a Volunteer
+            <ArrowRight size={18} aria-hidden="true" />
+          </a>
+
+          {/* Secondary Button */}
+          <a href="#Programs" className="story flex items-center gap-2">
+            Explore Our Work
+            <ArrowRight size={18} aria-hidden="true" />
+          </a>
         </div>
+        
         <div className="controls flex items-center gap-3">
           <b>0{i + 1}</b>
           <div>
