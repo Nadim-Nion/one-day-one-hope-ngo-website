@@ -1,9 +1,6 @@
 @import "tailwindcss";
-
 @import "@fontsource-variable/source-serif-4";
 @import "@fontsource-variable/source-sans-3";
-
-
 :root {
   --bg: #ffffff;
   --ink: #202824;
@@ -12,23 +9,10 @@
   --soft: #f5f6f3;
   --line: #e1e5e2;
   --gold: #eab547;
-
   --accent-hover: #104b36;
+  /* new font */
+  font-size: clamp(16px, 0.9vw, 20px);
 }
-
-.dark {
-  --bg: #151a17;
-  --ink: #f3f5f3;
-  --muted: #b6c1ba;
-  --accent: #80c7a5;
-  --soft: #202823;
-  --line: #354139;
-  --gold: #eab547;
-
-  --accent-hover: #a3d9bd;
-}
-
-
 .shade {
   background: linear-gradient(
     90deg,
@@ -37,15 +21,12 @@
     rgba(10, 18, 14, 0.12) 100%
   );
 }
-
 h1 svg {
   display: none;
 }
-
 h1 span {
   color: inherit;
 }
-
 @media (max-width: 760px) {
   .shade {
     background: linear-gradient(
@@ -55,41 +36,37 @@ h1 span {
     );
   }
 }
-
 .wrap {
-  width: min(88%, 78rem);
-  margin: auto;
+  /* width: min(88%, 78rem);
+  margin: auto; */
+
+  /* new styles */
+  width: min(90%, 1440px);
+  margin-inline: auto;
 }
-
-
 body {
   font-family: "Source Sans 3 Variable", sans-serif;
   font-weight: 400;
   line-height: 1.7;
 }
-
 h1,
 h2 {
   font-family: "Source Serif 4 Variable", serif;
   font-weight: 700;
   letter-spacing: -0.025em;
 }
-
 h1 {
   font-size: clamp(3rem, 5.5vw, 5.5rem);
   line-height: 1.08;
 }
-
 h2 {
   font-size: clamp(2rem, 3.2vw, 3.2rem);
   line-height: 1.2;
 }
-
 h3 {
   font-weight: 600;
   letter-spacing: -0.015em;
 }
-
 header {
   background: var(--bg);
   position: sticky;
@@ -219,6 +196,7 @@ small {
 .eyebrow {
   color: var(--gold);
 }
+
 h1 {
   font-size: 6.55rem;
   line-height: 1.025;
@@ -303,82 +281,26 @@ p {
   height: 2.6rem;
   color: var(--bg);
 }
-/* .pillars {
-  padding-block: 2.6rem 3.6rem;
-}
-.pillars button {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  text-align: left;
-  gap: 0.85rem;
-  font-size: 0.81rem;
-  color: var(--muted);
-  padding: 1rem 0.3rem;
-}
-.pillars button + button {
-  border-left: 1px solid var(--line);
-}
-.pillars button > svg {
-  display: none;
-}
-.pillars span {
-  display: grid;
-  place-items: center;
-  width: 3.45rem;
-  height: 3.45rem;
-  border-radius: 50%;
-  background: #daf4e8;
-  color: #007958;
-  transition: 0.3s;
-}
-.pillars button:hover span {
-  transform: rotate(-10deg) scale(1.1);
-}
-.pillars span svg {
-  width: 1.8rem;
-  height: 1.8rem;
-  stroke-width: 1.8;
-}
-.pillars button:nth-child(2) span {
-  background: #e1f1fb;
-  color: #2075a1;
-}
-.pillars button:nth-child(3) span {
-  background: #fff1ca;
-  color: #a86300;
-}
-.pillars button:last-child span {
-  background: #ffe7da;
-  color: #c25832;
-} */
-
 .pillars button:nth-child(n) span {
   background: transparent;
   color: var(--accent);
-
   width: 2.8rem;
   height: 2.8rem;
-
   border-radius: 0;
   transition: color 200ms ease;
 }
-
 .pillars span svg {
   width: 1.8rem;
   height: 1.8rem;
   stroke-width: 1.6;
 }
-
 .pillars button:hover span {
   transform: none;
   color: var(--accent-hover);
 }
-
 .pillars button h3 {
   font-weight: 600;
 }
-
 h3 {
   font-size: 1.04rem;
   color: var(--ink);
@@ -390,8 +312,17 @@ h3 {
   background: var(--soft);
 }
 .space {
-  padding-block: 6rem;
+  /* padding-block: 6rem; */
+
+  /* new style */
+  padding-block: clamp(3.5rem, 6vw, 6rem);
 }
+
+p {
+  line-height: 1.7;
+  font-weight: 400;
+}
+
 h2 {
   font-weight: 810;
   font-size: clamp(2rem, 3.65vw, 3.5rem);
@@ -460,6 +391,13 @@ dialog::backdrop {
 body:has(dialog[open]) {
   overflow: hidden;
 }
+
+@media (min-width: 2560px) {
+  .wrap {
+    max-width: 1680px;
+  }
+}
+
 @media (max-width: 1120px) {
   nav {
     gap: 1rem;
@@ -854,132 +792,208 @@ footer details {
     font-size: 0.73rem;
   }
 }
-
-
 #Gallery {
   background: var(--bg);
 }
-
 #Gallery .tile {
   position: relative;
   overflow: hidden;
-
   border-radius: 6px;
   box-shadow: none;
-
   aspect-ratio: 3 / 2;
 }
-
 #Gallery .tile img {
   width: 100%;
   height: 100%;
   object-fit: cover;
-
   filter: none;
-
   transition: transform 400ms ease;
 }
-
 @media (hover: hover) {
   #Gallery .tile:hover img {
     transform: scale(1.025);
   }
 }
-
 @media (prefers-reduced-motion: reduce) {
   #Gallery .tile img {
     transition: none;
   }
 }
 
+/* Night theme. The existing toggle adds .dark to the document root. */
+.dark {
+  color-scheme: dark;
+  --bg: #111618;
+  --soft: #192123;
+  --panel: #202b2d;
+  --ink: #f4f3eb;
+  --muted: #bcc9c8;
+  --line: #364447;
+  --accent: #8ad7ba;
+  --accent-hover: #afead3;
+  --gold: #f1c77c;
+  --field: #101719;
+  --field-border: #647b7d;
+  background: var(--bg);
+  color: var(--ink);
+}
+.dark body,
+body.dark,
+.dark #root {
+  background: var(--bg);
+  color: var(--ink);
+}
+.dark header {
+  box-shadow: inset 0 -1px var(--line);
+}
+.dark .theme,
+.dark .box,
+.dark dialog,
+.dark .dropdown {
+  background: var(--panel);
+  color: var(--ink);
+  border: 1px solid var(--line);
+}
+.dark dialog,
+.dark .dropdown {
+  box-shadow: 0 18px 48px #0006;
+}
+.dark dialog::backdrop {
+  background: #050809cf;
+}
+.dark .theme:hover {
+  background: var(--line);
+  color: var(--accent);
+}
+.dark .pill:not(.yellow) {
+  background: var(--accent);
+  color: #102820;
+}
+.dark .pill:not(.yellow):hover {
+  background: var(--accent-hover);
+}
+.dark .pill:hover,
+.dark .theme:hover {
+  transform: none;
+  box-shadow: none;
+}
+.dark #Home {
+  background: var(--bg);
+  color: #fff;
+}
+.dark #Home .shade {
+  background:
+    linear-gradient(
+      90deg,
+      #0b1114f5 0%,
+      #0b1114cd 29%,
+      #0b111478 48%,
+      transparent 73%
+    ),
+    linear-gradient(0deg, #0b1114bf, transparent 40%);
+}
+.dark #Home h1 {
+  font-weight: 680;
+  letter-spacing: -0.035em;
+}
+.dark h2 {
+  font-weight: 650;
+  letter-spacing: -0.025em;
+}
+.dark #Home .copy p {
+  color: #f1f3ef;
+}
+.dark .pillars button:nth-child(n) span {
+  background: transparent;
+  color: var(--accent);
+}
+.dark .pillars button:hover span {
+  color: var(--accent-hover);
+}
+.dark .strip {
+  background: #17352f;
+  color: var(--ink);
+}
+.dark footer {
+  background: #0b1012;
+  border-top: 1px solid var(--line);
+  color: var(--ink);
+}
+.dark footer a:not(.brand),
+.dark footer p,
+.dark .strip p {
+  color: var(--muted);
+}
+.dark footer a:hover {
+  color: var(--accent-hover);
+}
+.dark :is(input, select, textarea),
+.dark .box button:not(.pill) {
+  background: var(--field);
+  color: var(--ink);
+  border-color: var(--field-border);
+}
+.dark ::placeholder {
+  color: #9cadad;
+  opacity: 1;
+}
+.dark .box button[aria-pressed="true"] {
+  background: #24483e;
+  color: #ddfff2;
+  border-color: var(--accent);
+}
+.dark .form-success {
+  background: #18372e;
+  color: #b4ecd4;
+}
+.dark .form-error {
+  background: #402426;
+  color: #ffc3b9;
+}
+.dark :focus-visible {
+  outline: 3px solid var(--gold);
+  outline-offset: 4px;
+}
+.dark ::selection {
+  background: #386553;
+  color: white;
+}
+@media (max-width: 760px) {
+  .dark #Home .shade {
+    background: linear-gradient(
+      0deg,
+      #111618 35%,
+      #111618ef 44%,
+      transparent 83%
+    );
+  }
+}
 
-/* Volunteer navigation */
-
-/* #Volunteer {
-  scroll-margin-top: 90px;
-} */
-
-/* Submit button */
-
-/* .submit-button {
+/* .btn-primary {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: 0.65rem;
-  width: 100%;
-  min-height: 50px;
-  cursor: pointer;
-  transition:
-    background-color 200ms ease,
-    opacity 200ms ease,
-    transform 200ms ease;
-}
+  gap: 0.5rem;
 
-.submit-button:disabled {
-  opacity: 0.7;
-  cursor: wait;
-}
+  padding: 0.85rem 1.5rem;
 
-.submit-button:active:not(:disabled) {
-  transform: scale(0.98);
-} */
+  background: #176247;
+  color: #ffffff;
 
-/* Form feedback */
-
-/* .form-feedback {
-  display: flex;
-  align-items: flex-start;
-  gap: 0.8rem;
-  margin-top: 1rem;
-  padding: 1rem;
-  border: 1px solid;
-  border-radius: 8px;
-  font-size: 0.95rem;
-  line-height: 1.6;
-}
-
-.form-feedback svg {
-  flex-shrink: 0;
-}
-
-.form-feedback p {
-  margin: 0;
-  color: inherit;
-}
-
-.form-success {
-  background: #edf7f0;
-  border-color: #b8ddc5;
-  color: #176247;
-}
-
-.form-error {
-  flex-direction: column;
-  background: #fff8ed;
-  border-color: #ead4a7;
-  color: #79521b;
-}
-
-.retry-button {
-  background: transparent;
-  border: none;
-  padding: 0;
-  color: inherit;
+  border-radius: 6px;
+  font-size: 1rem;
   font-weight: 600;
-  text-decoration: underline;
-  cursor: pointer;
-} */
 
-/* Dark mode */
+  box-shadow: none;
 
-/* .dark .form-success {
-  background: #173528;
-  border-color: #315d44;
-  color: #a7e5bc;
+  transition: background-color 200ms ease;
 }
 
-.dark .form-error {
-  background: #332b1c;
-  border-color: #5d4c2c;
-  color: #f3d59c;
+.btn-primary:hover {
+  background: #104b36;
+}
+
+.btn-primary:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 4px;
 } */
