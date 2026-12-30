@@ -1,6 +1,6 @@
-import { useState, useEffect } from "react";
-import { ChevronDown, ArrowUpRight, Sun, Moon, Menu, X } from "lucide-react";
-import { links, founder } from "../data";
+import { ArrowUpRight, ChevronDown, Menu, Moon, Sun, X } from "lucide-react";
+import { useEffect, useState } from "react";
+import { links } from "../data";
 export const Header = () => {
   const [more, expand] = useState(false);
   const root = document.documentElement;
@@ -112,8 +112,13 @@ export const Header = () => {
           >
             {dark ? <Sun /> : <Moon />}
           </button>
-          <a className="pill" href={founder} target="_blank" rel="noreferrer">
-            The person behind <ArrowUpRight />
+          <a
+            href="https://sanjid-sabab-mahi-portfolio-f91065.netlify.app/"
+            // className="btn"
+            className="pill"
+          >
+            The Person Behind
+            <ArrowUpRight size={17} />
           </a>
           <button
             className="menu"
