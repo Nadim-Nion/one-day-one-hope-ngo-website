@@ -38,7 +38,7 @@ export const Footer = () => (
         <summary>Privacy & terms of use</summary>The theme preference is saved
         in your browser. The contact form only copies text to your clipboard. No
         payment or application is processed. Meal estimates are for planning
-        only. Images illustrate the programs and are AI-generated.
+        only.
       </details>
       © One Day One Hope
     </div>
